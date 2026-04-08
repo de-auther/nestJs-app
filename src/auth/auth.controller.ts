@@ -22,7 +22,7 @@ export class AuthController {
         }
     @Post('logout')
     async logout(@Session() session:any){
-        session.distroy();
+        session.destroy();
         return {message:"loggedOut"}
     }
 
